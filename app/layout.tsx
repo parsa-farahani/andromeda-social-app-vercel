@@ -11,8 +11,18 @@ import SidebarSkeleton from "@/components/modules/AppSidebar/SidebarSkeleton";
 
 
 export const metadata: Metadata = {
+
+  metadataBase: new URL(
+    "https://andromeda-social-app-vercel-tau.vercel.app"
+  ),
+
   title: "Andromeda - Social App",
+
   description: "Andromeda is a modern social media platform where users can share posts, interact with others and build their online community.",
+
+  robots: {
+    index: true,
+  },
 
   verification: {
     google: "JFzbwzRJyoKY_H1RQ6jYaXMza_lZh0NOBE-V5NAmGD0",

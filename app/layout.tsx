@@ -12,7 +12,12 @@ import SidebarSkeleton from "@/components/modules/AppSidebar/SidebarSkeleton";
 
 export const metadata: Metadata = {
   title: "Andromeda - Social App",
-  description: "Social Media App - Created with Nextjs",
+  description: "Andromeda is a modern social media platform where users can share posts, interact with others and build their online community.",
+
+  verification: {
+    google: "JFzbwzRJyoKY_H1RQ6jYaXMza_lZh0NOBE-V5NAmGD0",
+  },
+
 };
 
 

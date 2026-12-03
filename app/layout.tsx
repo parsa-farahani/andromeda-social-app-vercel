@@ -16,16 +16,84 @@ export const metadata: Metadata = {
     "https://andromeda-social-app-vercel-tau.vercel.app"
   ),
 
-  title: "Andromeda - Social App",
+  title: {
+    default: "Andromeda - Social App",
+    template: "%s | Andromeda",
+  },
 
-  description: "Andromeda is a modern social media platform where users can share posts, interact with others and build their online community.",
+  description: "Andromeda is a modern social media platform where users can share posts, interact with others and build their community.",
+
+  applicationName: "Andromeda",
+
+  authors: [
+    {
+      name: "Parsa Farahani",
+    },
+  ],
+
+  // creator: "Andromeda",
+  // publisher: "Andromeda",
+
+  category: "social networking",
+
+  keywords: [
+    "Andromeda",
+    "Social Media",
+    "Social Network",
+    "Social App",
+    "Online Community",
+    "Share Posts",
+    "Connect with People",
+  ],
+
+  alternates: {
+    canonical: "/",
+  },
 
   robots: {
     index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    }
   },
 
   verification: {
     google: "JFzbwzRJyoKY_H1RQ6jYaXMza_lZh0NOBE-V5NAmGD0",
+  },
+
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "/",
+    siteName: "Andromeda",
+    title: "Andromeda - Social App",
+    description:
+      "Connect with people, share your thoughts, and build your online community with Andromeda.",
+    images: [
+      {
+        url: "/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Andromeda - Social App",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Andromeda - Social App",
+    description:
+      "Connect with people, share your thoughts, and build your online community with Andromeda.",
+    images: ["/opengraph-image.png"],
+  },
+
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-icon.png",
   },
 
 };
